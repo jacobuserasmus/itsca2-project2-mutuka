@@ -1,0 +1,30 @@
+# --- caches / envs / IDE ---
+__pycache__/
+*.pyc
+*.egg-info/
+.~lock.*
+build/*.~lock.*
+.DS_Store
+.venv/
+.idea/
+
+# --- third-party / copyrighted course material — NEVER publish ---
+9781838822323-SCIENTIFIC_COMPUTING_WITH_PYTHON.pdf
+Intro to Python*.pdf
+Module Guide*.pdf
+Project 2 _ Eduvos.pdf
+Individual Assignment Coversheet*
+Model Overview.pdf
+
+# --- large source images (downscaled copies live in eduvos_itsca2/assets) ---
+Design_Elements.png
+MutukaLogo.png
+SadFace.png
+SadRobot.png
+
+# --- build intermediates (the final PDFs are committed explicitly) ---
+build/*.odt
+build/*.odp
+build/*.~lock.*
+build/test_table.*
+build/ITSCA2-Project2-Q1.pdf

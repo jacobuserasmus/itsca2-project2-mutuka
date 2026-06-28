@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eduvos-itsca2"
+version = "0.2.0"
+description = "ITSCA2 Project 2 toolkit — branded report/deck generator, tagged-notebook compiler, and Mutuka vehicle data-prep (Eduvos)."
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "scikit-learn",
+    "Pillow",
+    "nbformat",
+    "nbclient",
+    "nbconvert",
+]
+
+[project.optional-dependencies]
+notebook = ["jupyter", "ipykernel"]
+
+[tool.setuptools]
+packages = ["eduvos_itsca2"]
+
+[tool.setuptools.package-data]
+eduvos_itsca2 = ["assets/*.png"]
